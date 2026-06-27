@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC IT - Soporte y Sistemas</title>
+    <style>
+        /* CSS sencillo para que no se vea en blanco y negro */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #102a43; /* Azul oscuro */
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #243b53; /* Azul un poco más claro */
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #9fb3c8;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #63b3ed; /* Celeste al pasar el mouse */
+        }
+
+        /* Esto junta la sección y la barra lateral como pide la imagen */
+        main {
+            display: flex;
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 10px;
+            gap: 20px;
+        }
+
+        section {
+            flex: 3; /* El contenido es más ancho */
+        }
+
+        article {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-bottom: 4px solid #102a43;
+        }
+
+        aside {
+            flex: 1; /* La barra de servicio es más angosta */
+            background: white;
+            padding: 15px;
+            height: fit-content;
+        }
+
+        .publicidad {
+            border: 2px dashed #63b3ed;
+            padding: 10px;
+            margin-top: 20px;
+            text-align: center;
+            background-color: #ebf8ff;
+        }
+
+        footer {
+            background-color: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: #63b3ed;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="inicio">
+        <h1>PC IT - Soluciones Tecnológicas</h1>
+        <p>Servicios de Soporte Técnico y Mantenimiento de Sistemas</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#articulos">Artículos</a>
+        <a href="#tutoriales">Tutoriales</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+        
+        <section id="articulos">
+            
+            <article>
+                <h2>Mantenimiento Preventivo de Servidores y Bases de Datos</h2>
+                <p><small>Publicado por: Soporte PC IT | Fecha: 26 de Junio de 2026</small></p>
+                <p>Para evitar caídas en los sistemas de facturación y puntos de venta (POS), es vital realizar chequeos de los discos duros, revisar los servicios activos y automatizar los respaldos de datos de la empresa.</p>
+            </article>
+
+            <article id="tutoriales">
+                <h2>¿Cómo configurar una red local segura para tu oficina?</h2>
+                <p><small>Publicado por: Soporte PC IT | Fecha: 25 de Junio de 2026</small></p>
+                <p>En este tutorial te enseñamos los pasos básicos para conectar tus routers y puntos de acceso de forma óptima, asegurando que el internet de los clientes esté separado de los datos administrativos.</p>
+            </article>
+
+        </section>
+
+        <aside>
+            <h3>Nuestros Servicios</h3>
+            <ul>
+                <li>Soporte Técnico</li>
+                <li>Redes e Internet</li>
+                <li>Sistemas POS</li>
+                <li>Respaldos</li>
+            </ul>
+
+            <div class="publicidad">
+                <p>¿Buscas soporte?<br>¡Escríbenos!</p>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer id="contacto">
+        <p>Contacto del Administrador: <a href="mailto:pedrito_697@hotmail.com">pedrito_697@hotmail.com</a></p>
+        <p>&copy; 2026 PC IT. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
