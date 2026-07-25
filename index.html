@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PC IT - Soporte y Sistemas</title>
     <style>
-        /* CSS sencillo para que no se vea en blanco y negro */
+        /* CSS sencillo */
         body {
             font-family: Arial, sans-serif;
             background-color: #f0f4f8;
@@ -15,14 +15,14 @@
         }
 
         header {
-            background-color: #102a43; /* Azul oscuro */
+            background-color: #102a43;
             color: white;
             text-align: center;
             padding: 20px;
         }
 
         nav {
-            background-color: #243b53; /* Azul un poco más claro */
+            background-color: #243b53;
             padding: 10px;
             text-align: center;
         }
@@ -35,10 +35,9 @@
         }
 
         nav a:hover {
-            color: #63b3ed; /* Celeste al pasar el mouse */
+            color: #63b3ed;
         }
 
-        /* Esto junta la sección y la barra lateral como pide la imagen */
         main {
             display: flex;
             max-width: 1000px;
@@ -48,7 +47,7 @@
         }
 
         section {
-            flex: 3; /* El contenido es más ancho */
+            flex: 3;
         }
 
         article {
@@ -59,10 +58,43 @@
         }
 
         aside {
-            flex: 1; /* La barra de servicio es más angosta */
+            flex: 1;
             background: white;
             padding: 15px;
             height: fit-content;
+        }
+
+        /* Estilos sencillos para el formulario de la tarea */
+        form {
+            background: #f8fafc;
+            padding: 15px;
+            border: 1px solid #cbd5e1;
+            margin-top: 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 8px;
+            font-size: 14px;
+        }
+
+        input {
+            width: 90%;
+            padding: 6px;
+            margin-top: 4px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 8px 12px;
+            background-color: #102a43;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #243b53;
         }
 
         .publicidad {
@@ -96,7 +128,7 @@
     <nav>
         <a href="#inicio">Inicio</a>
         <a href="#articulos">Artículos</a>
-        <a href="#tutoriales">Tutoriales</a>
+        <a href="#investigacion">Investigación GET/POST</a>
         <a href="#contacto">Contacto</a>
     </nav>
 
@@ -110,10 +142,35 @@
                 <p>Para evitar caídas en los sistemas de facturación y puntos de venta (POS), es vital realizar chequeos de los discos duros, revisar los servicios activos y automatizar los respaldos de datos de la empresa.</p>
             </article>
 
-            <article id="tutoriales">
-                <h2>¿Cómo configurar una red local segura para tu oficina?</h2>
-                <p><small>Publicado por: Soporte PC IT | Fecha: 25 de Junio de 2026</small></p>
-                <p>En este tutorial te enseñamos los pasos básicos para conectar tus routers y puntos de acceso de forma óptima, asegurando que el internet de los clientes esté separado de los datos administrativos.</p>
+            <!-- SECCIÓN NUEVA AGREGADA PARA LA TAREA DEL PROFESOR -->
+            <article id="investigacion">
+                <h2>Investigación: Envío de Datos con Métodos GET y POST</h2>
+                <p><small>Publicado por: Pedro Castillo | Cédula/Código: 246064</small></p>
+                
+                <h3>1. Prueba de Envío con Método GET</h3>
+                <p>Al presionar "Enviar con GET", los datos viajan visibles directamente en la URL del navegador (ejemplo: <code>?usuario=pedro&busqueda=servidores</code>).</p>
+                
+                <form action="#investigacion" method="GET">
+                    <label>Usuario:</label>
+                    <input type="text" name="usuario" placeholder="Escribe tu usuario aquí">
+                    
+                    <label>Búsqueda:</label>
+                    <input type="text" name="busqueda" placeholder="¿Qué deseas buscar?">
+                    
+                    <button type="submit">Enviar datos con GET</button>
+                </form>
+
+                <hr style="margin-top: 20px;">
+
+                <h3>2. Diferencias entre Métodos GET y POST</h3>
+                <ul>
+                    <li><strong>Método GET:</strong> Adjunta los datos al final de la URL. Es visible para cualquier persona que mire la pantalla, se guarda en el historial del navegador y tiene un límite de caracteres. Se usa principalmente para solicitar o buscar información.</li>
+                    <li><strong>Método POST:</strong> Envía los datos de forma oculta dentro del cuerpo (body) de la petición HTTP. No se muestra en la URL ni se guarda en el historial del navegador, permitiendo enviar mayor cantidad de información.</li>
+                </ul>
+
+                <h3>3. ¿Qué método usar para enviar datos sensibles (contraseñas)?</h3>
+                <p><strong>Respuesta:</strong> Utilizaría obligatoriamente el método <strong>POST</strong> (combinado con protocolo HTTPS).</p>
+                <p><strong>Por qué:</strong> Si enviáramos una contraseña mediante el método GET, la clave quedaría completamente expuesta en la barra de direcciones del navegador, se guardaría en el historial de navegación y quedaría registrada en los archivos de log del servidor. Con POST la contraseña viaja oculta dentro del mensaje HTTP y no queda visible a simple vista.</p>
             </article>
 
         </section>
